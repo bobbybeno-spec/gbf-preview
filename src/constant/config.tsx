@@ -676,7 +676,7 @@ export const careGroups = [
       <>
         <div className='carousel-cell w-full'>
           <h3>Sarjapur Rd Care Group</h3>
-          <p className='subhead'>Time : 7:00PM, Wednesday</p>
+          <p className='subhead'>Time : 7:00PM, Friday</p>
           <div className='md:text-sm lg:text-base xl:text-lg'>
             <p>
               <strong>Spoc: Ben Kurian</strong>
@@ -696,7 +696,7 @@ export const careGroups = [
       <>
         <div className='carousel-cell w-full'>
           <h3>Marathahalli Care Group</h3>
-          <p className='subhead'>Time : 7:30PM, Thursday</p>
+          <p className='subhead'>Time : 7:00PM, Friday</p>
           <div className='md:text-sm lg:text-base xl:text-lg'>
             <p>
               <strong>Spoc: George Mattackal</strong>
@@ -716,7 +716,7 @@ export const careGroups = [
       <>
         <div className='carousel-cell w-full'>
           <h3>J.P Nagar Care Group</h3>
-          <p className='subhead'>Time : 7:30PM, Friday</p>
+          <p className='subhead'>Time : 7:00PM, Friday</p>
           <div className='md:text-sm lg:text-base xl:text-lg'>
             <p>
               <strong>Spoc: Ramanan</strong>
@@ -736,7 +736,7 @@ export const careGroups = [
       <>
         <div className='carousel-cell w-full'>
           <h3>Electronic City Care Group</h3>
-          <p className='subhead'>Time : 8:00PM, Friday</p>
+          <p className='subhead'>Time : 7:00PM, Friday</p>
           <div className='md:text-sm lg:text-base xl:text-lg'>
             <p>
               <strong>Spoc: Jean Thomas</strong>
@@ -750,26 +750,26 @@ export const careGroups = [
     ),
     mapEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31120.66348947178!2d77.63522931963954!3d12.837917079147275!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae6c8a7750e1c3%3A0x4a5cfc0fce5af71d!2sElectronic%20City%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1752741346091!5m2!1sen!2sin',
   },
-  {
-    title: 'KORAMANGALA',
-    content: (
-      <>
-        <div className='carousel-cell w-full'>
-          <h3>Koramangala Care Group</h3>
-          <p className='subhead'>Time : 5:30PM, Saturday</p>
-          <div className='md:text-sm lg:text-base xl:text-lg'>
-            <p>
-              <strong>Spoc: Justus George</strong>
-            </p>
-            <p>
-              The Koramangala Care group gathers every Saturday at 5:30 PM. They spend their time singing together, sharing, and learning from the Word of God. Each care group is followed by fellowship over dinner.
-            </p>
-          </div>
-        </div>
-      </>
-    ),
-    mapEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15556.441550940655!2d77.60182550967998!3d12.900622829044938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae14eec814197d%3A0xcf0ad378f26271e9!2sBommanahalli%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1752741318849!5m2!1sen!2sin',
-  },
+  /* {
+     title: 'KORAMANGALA',
+     content: (
+       <>
+         <div className='carousel-cell w-full'>
+           <h3>Koramangala Care Group</h3>
+           <p className='subhead'>Time : 5:30PM, Saturday</p>
+           <div className='md:text-sm lg:text-base xl:text-lg'>
+             <p>
+               <strong>Spoc: Justus George</strong>
+             </p>
+             <p>
+               The Koramangala Care group gathers every Saturday at 5:30 PM. They spend their time singing together, sharing, and learning from the Word of God. Each care group is followed by fellowship over dinner.
+             </p>
+           </div>
+         </div>
+       </>
+     ),
+     mapEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15556.441550940655!2d77.60182550967998!3d12.900622829044938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae14eec814197d%3A0xcf0ad378f26271e9!2sBommanahalli%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1752741318849!5m2!1sen!2sin',
+   },*/
 ];
 
 export const ourBeliefs = [
